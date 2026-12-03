@@ -883,3 +883,159 @@ code, pre {
     text-align: center;
   }
 }
+
+
+/* ── Research program: data → decisions → AI flow ───────────────── */
+.section-header--stacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.research-intro {
+  max-width: 720px;
+  margin-bottom: 2rem;
+  font-size: 1.025rem;
+  color: var(--text-secondary);
+}
+
+.research-flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.research-flow .research-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem;
+}
+
+/* arrow connectors between layers */
+.research-flow .research-card:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -1.45rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-top: 2px solid var(--accent-primary);
+  border-right: 2px solid var(--accent-primary);
+  transform: translateY(-50%) rotate(45deg);
+  opacity: 0.55;
+}
+
+.research-card-top {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.9rem;
+}
+
+.research-card-top .research-icon {
+  margin-bottom: 0;
+}
+
+.research-step {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  white-space: nowrap;
+}
+
+.research-current {
+  margin-left: auto;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-light);
+  color: var(--accent-primary);
+  white-space: nowrap;
+}
+
+.research-card--focus {
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.research-flow .research-card h4 {
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
+}
+
+.research-card p.research-question {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.65rem;
+}
+
+.research-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.research-tags .pub-badge {
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.research-tags a.pub-badge {
+  color: var(--accent-primary);
+  border-color: var(--accent-light);
+}
+
+.research-tags a.pub-badge:hover {
+  background-color: var(--accent-light);
+}
+
+.research-crosscut {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px dashed var(--border-color);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-secondary);
+}
+
+.research-crosscut .research-icon {
+  flex-shrink: 0;
+  margin-bottom: 0;
+}
+
+.research-crosscut h4 {
+  font-size: 1.05rem;
+  margin: 0.2rem 0 0.35rem;
+}
+
+.research-crosscut p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+  max-width: 760px;
+}
+
+@media (max-width: 860px) {
+  .research-flow {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .research-flow .research-card:not(:last-child)::after {
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: -1.3rem;
+    transform: translateX(-50%) rotate(135deg);
+  }
+}

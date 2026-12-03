@@ -129,64 +129,84 @@
          RESEARCH — INTERCONNECTED NARRATIVE, NOT SILOS
     ════════════════════════════════════════════════════════════════ -->
     <section class="section" id="research">
-      <div class="section-header">
+      <div class="section-header section-header--stacked">
         <div class="section-title-wrap">
           <h2>Research Program</h2>
         </div>
         <span class="section-tagline">Accountable information systems, from data to decisions</span>
       </div>
       
-      <p style="max-width: 720px; margin-bottom: 2rem; font-size: 1.025rem; color: var(--text-secondary);">
+      <p class="research-intro">
         Organisations increasingly rely on technical systems to collect, condense and act on information from many sources. My research follows that chain from end to end: whether the data can be trusted, how it supports decisions, and whether AI systems that mediate those decisions stay faithful to the people and evidence behind them.
       </p>
       
-      <div class="research-grid">
-        <!-- PILLAR 1 -->
-        <div class="research-card">
-          <div class="research-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <div class="research-flow">
+        <!-- LAYER 1 -->
+        <article class="research-card">
+          <div class="research-card-top">
+            <div class="research-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+            </div>
+            <span class="research-step">01 · Data</span>
           </div>
-          <h4>Auditing AI-Mediated Decisions</h4>
-          <p>I examine which views survive AI-generated summaries, how language models handle competing values, and what choices they make when drafting collective proposals.</p>
-          <div style="margin-top: 0.75rem;">
-            <a class="pub-badge" href="./apps/provenance-lab/">Provenance Lab</a>
-            <span class="pub-badge">LLM Evaluation</span>
-            <span class="pub-badge">Algorithmic Accountability</span>
+          <h4>Trustworthy Data Infrastructures</h4>
+          <p class="research-question">Can the data be trusted?</p>
+          <p>I make data from distributed, low-cost and citizen-run sensors reliable enough to act on, through trust-based calibration, anomaly detection and quality assurance across large networks such as AirBox, Soc-IoT and AirKit.</p>
+          <div class="research-tags">
+            <a class="pub-badge" href="https://github.com/sachit27/Trust-Based-Calibration-for-Low-Cost-PM2.5-Sensors">Trust-Based Calibration</a>
+            <span class="pub-badge">Sensor Networks</span>
+            <span class="pub-badge">Citizen Science</span>
           </div>
-        </div>
+        </article>
         
-        <!-- PILLAR 2 -->
-        <div class="research-card">
-          <div class="research-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+        <!-- LAYER 2 -->
+        <article class="research-card">
+          <div class="research-card-top">
+            <div class="research-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            </div>
+            <span class="research-step">02 · Decisions</span>
           </div>
           <h4>Decision Support for Public Organisations</h4>
-          <p>Spatial, scenario and multi-criteria tools that help administrations choose under uncertainty, from building-level climate adaptation in Zurich and adaptive pathways for nature-based solutions to equity-aware analysis of urban greenery and mobility.</p>
-          <div style="margin-top: 0.75rem;">
+          <p class="research-question">Does it help organisations decide?</p>
+          <p>I build spatial and scenario tools that help administrations decide under uncertainty, from building-level climate adaptation in Zurich to equity-aware planning of urban greenery and mobility.</p>
+          <div class="research-tags">
             <a class="pub-badge" href="https://github.com/sachit27/greenR">greenR</a>
             <span class="pub-badge">Routify</span>
             <span class="pub-badge">Scenario Planning</span>
           </div>
-        </div>
+        </article>
         
-        <!-- PILLAR 3 -->
-        <div class="research-card">
-          <div class="research-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+        <!-- LAYER 3 -->
+        <article class="research-card research-card--focus">
+          <div class="research-card-top">
+            <div class="research-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <span class="research-step">03 · AI</span>
+            <span class="research-current">Current focus</span>
           </div>
-          <h4>Trustworthy Data Infrastructures</h4>
-          <p>Making data from distributed, low-cost and citizen-run sources reliable enough to act on: trust-based calibration, anomaly detection and quality assurance for large sensor networks (AirBox, Soc-IoT, AirKit), and translating citizen-generated data into evidence for policy.</p>
-          <div style="margin-top: 0.75rem;">
-            <a class="pub-badge" href="https://github.com/sachit27/Trust-Based-Calibration-for-Low-Cost-PM2.5-Sensors">Trust-Based Sensor Calibration</a>
-            <span class="pub-badge">Sensor Networks</span>
-            <span class="pub-badge">Citizen Science</span>
+          <h4>Auditing AI-Mediated Decisions</h4>
+          <p class="research-question">Does AI stay faithful to its sources?</p>
+          <p>I examine which views survive AI-generated summaries, how language models handle competing values, and what choices they make when drafting collective proposals.</p>
+          <div class="research-tags">
+            <a class="pub-badge" href="./apps/provenance-lab/">Provenance Lab</a>
+            <span class="pub-badge">LLM Evaluation</span>
+            <span class="pub-badge">Algorithmic Accountability</span>
           </div>
-        </div>
+        </article>
       </div>
       
-      <p style="max-width: 720px; margin-top: 2rem; font-size: 0.95rem; color: var(--text-muted); line-height: 1.65;">
-        I use <strong>value-sensitive and participatory design</strong> to involve communities and public organisations in building and evaluating these systems. Their input helps identify whose views the systems should capture and what evidence users need to check.
-      </p>
+      <div class="research-crosscut">
+        <div class="research-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <div>
+          <span class="research-step">Across all three</span>
+          <h4>Value-Sensitive &amp; Participatory Design</h4>
+          <p>I involve communities and public organisations in building and evaluating these systems. Their input helps identify whose views the systems should capture and what evidence users need to check.</p>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════
@@ -294,7 +314,7 @@
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
-              <div class="timeline-period">Sep 2015 – Sep 2018</div>
+              <div class="timeline-period">Sep 2015 – Jun 2019</div>
               <div class="timeline-title">PhD Researcher</div>
               <div class="timeline-org">Academia Sinica</div>
             </div>

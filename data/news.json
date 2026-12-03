@@ -1,10 +1,5 @@
 [
   {
-    "date": "Nov 2026",
-    "badge": "Preprint",
-    "content": "<em>From Opinions to Commitments: Unstable Assignments and Silent Choices in AI-Mediated Proposals</em> posted on <strong>arXiv</strong> (2611.05135), with Javier Argota Sánchez-Vaquerizo, Arthur Capozzi and Dirk Helbing."
-  },
-  {
     "date": "2026",
     "badge": "Publication",
     "content": "<em>Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis</em> accepted at the <strong>NeurIPS 2026 Workshop on Trustworthy AI for Good (AI4GOOD)</strong>. Try the <a href=\"./apps/provenance-lab/\">Provenance Lab demo</a>."
