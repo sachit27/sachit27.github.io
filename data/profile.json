@@ -21,7 +21,7 @@
   "research_focus": [
     {
       "title": "Auditing AI-Mediated Decisions",
-      "description": "Methods and tools for checking whether AI systems that summarise public input, weigh competing values or draft collective proposals remain faithful to their sources (participatory provenance, Provenance Lab, moral-reasoning evaluation of LLMs, audits of silent choices in AI-generated proposals)."
+      "description": "Examining which views survive AI-generated summaries, how language models handle competing values, and what choices they make when drafting collective proposals."
     },
     {
       "title": "Decision Support for Public Organisations",
