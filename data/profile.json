@@ -7,7 +7,7 @@
     "institution": "ETH Zurich",
     "city": "Zurich",
     "country": "Switzerland",
-    "address": "Stampfenbachstrasse 48, 8092 Z\u00fcrich, Switzerland"
+    "address": "Stampfenbachstrasse 48, 8092 Zürich, Switzerland"
   },
   "avatar": "https://avatars.githubusercontent.com/u/20027571?v=4",
   "links": {
@@ -20,76 +20,77 @@
   },
   "research_focus": [
     {
-      "title": "Urban Resilience & Nature-Based Solutions (NBS)",
-      "description": "High-resolution spatial modeling, remote sensing, and decision support tools for climate adaptation, urban greenness equity (greenR), and exploring adaptive pathways under climate uncertainty (Adaptive Multifutures Framework)."
+      "title": "Auditing AI-Mediated Decisions",
+      "description": "Methods and tools for checking whether AI systems that summarise public input, weigh competing values or draft collective proposals remain faithful to their sources (participatory provenance, Provenance Lab, moral-reasoning evaluation of LLMs, audits of silent choices in AI-generated proposals)."
     },
     {
-      "title": "Environmental Sensing & Spatio-Temporal Modeling",
-      "description": "Designing distributed IoT sensor networks, trust-based dynamic calibration algorithms, anomaly detection pipelines (ADF), and crowd-sourced environmental analytics (VAYU, exploreR, AirBox, UpStream)."
+      "title": "Decision Support for Public Organisations",
+      "description": "Spatial, scenario and multi-criteria tools that help administrations choose under uncertainty: building-level climate adaptation, adaptive pathways for nature-based solutions, and equity-aware analysis of urban greenery and mobility (greenR, Routify, Adaptive Multifutures)."
     },
     {
-      "title": "AI for Environment, Citizen Feedback & Moderation",
-      "description": "Developing participatory AI accountability tools (CitizenVoice) to analyze, summarize, and moderate citizen input in public consultations, safeguarding minority viewpoints and mitigating algorithmic bias."
+      "title": "Trustworthy Data Infrastructures",
+      "description": "Making data from distributed, low-cost and citizen-run sources reliable enough to act on: trust-based calibration, anomaly detection and quality assurance for large sensor networks (AirBox, Soc-IoT, AirKit, VAYU), and translating citizen-generated data into evidence for policy."
     },
     {
-      "title": "Responsible Technology Design & Value-Sensitive Design (VSD)",
-      "description": "Frameworks for ethical smart cities, participatory resilience, digital democracy, and agent-based modeling of collective intelligence and socio-technical transitions."
+      "title": "Value-Sensitive & Participatory Design",
+      "description": "The design approach across all three layers: co-design with the organisations and communities that use these systems, value-sensitive design, and agent-based modelling of facilitation and collective decision-making."
     }
   ],
   "grants": [
     {
-      "title": "Contours of Future Democratic Society",
-      "role": "Co-Principal Investigator (ETH Zurich)",
+      "title": "Democratic Algorithms for Cities: Whose Voice and Whose Power in AI-mediated Public Participation",
+      "role": "Principal Investigator (with Catarina Fontes, TUM)",
       "funder": "Gerda Henkel Stiftung",
-      "amount": "\u20ac227,000",
-      "period": "2026 \u2013 2028"
+      "amount": "€227,000",
+      "period": "2026 – 2028",
+      "url": "https://www.ieai.sot.tum.de/research/democratic-algorithms-for-cities/"
     },
     {
       "title": "UpStream: Participatory Water Quality Governance",
       "role": "Co-Investigator / Co-PI",
       "funder": "ESRC UK & MOST Taiwan",
-      "amount": "\u00a350,000",
-      "period": "2021 \u2013 2023"
+      "amount": "£50,000",
+      "period": "2021 – 2023"
     },
     {
       "title": "CArE-Cities: Clean Air Engineering for Cities",
       "role": "Grant Writing & Core Research Team",
       "funder": "Research England",
-      "amount": "\u00a3135,000",
-      "period": "2019 \u2013 2020"
+      "amount": "£135,000",
+      "period": "2019 – 2020"
     }
   ],
   "appointments": [
     {
-      "period": "Jan 2024 \u2013 Present",
+      "period": "Jan 2024 – Present",
       "role": "Senior Scientist & Lecturer",
       "organization": "ETH Zurich",
       "department": "Computational Social Science (COSS), D-GESS",
-      "description": "Leading research on urban resilience, spatial modeling, and participatory AI governance. Developing open-source tools (greenR, CitizenVoice) and co-managing an ERC Advanced Grant on participatory governance and digital democracy."
+      "description": "Leading research on auditing AI-mediated decisions, decision support for public organisations and trustworthy data infrastructures. Developing open-source tools (Provenance Lab, greenR, CitizenVoice) and co-managing an ERC Advanced Grant on participatory governance and digital democracy."
     },
     {
-      "period": "Oct 2020 \u2013 Dec 2023",
+      "period": "Oct 2020 – Dec 2023",
       "role": "Postdoctoral Researcher & Lecturer",
       "organization": "ETH Zurich",
       "department": "Computational Social Science (COSS), D-GESS",
       "description": "Conducted research on ERC Advanced Grant CoCi (Co-Evolving City Life). Developed Routify (multi-criteria environmental routing) and served as Co-Investigator on ESRC/MOST UpStream project."
     },
     {
-      "period": "Jun 2019 \u2013 Sep 2020",
+      "period": "Jun 2019 – Sep 2020",
       "role": "Postdoctoral Research Associate",
       "organization": "University of Cambridge",
       "department": "Department of Sociology",
       "description": "ERC Citizen Sense / AirKit project with Prof. Jennifer Gabrys. Co-developed and deployed community-driven air quality sensing toolkits across European and UK deployments."
     },
     {
-      "period": "Oct 2018 \u2013 May 2019",
+      "period": "Oct 2018 – May 2019",
       "role": "GCARE Research Fellow",
       "organization": "University of Surrey",
       "department": "Global Centre for Clean Air Research (GCARE)",
       "description": "EU Horizon 2020 iSCAPE project. Led co-creation studies and citizen-science air pollution monitoring campaigns across European cities."
     },
     {
-      "period": "Sep 2015 \u2013 Sep 2018",
+      "period": "Sep 2015 – Sep 2018",
       "role": "PhD Researcher",
       "organization": "Academia Sinica",
       "department": "Institute of Information Science, Taiwan",
@@ -100,19 +101,19 @@
     {
       "degree": "Ph.D. in Social Networks and Human-Centered Computing",
       "institution": "Academia Sinica & National Chengchi University (Joint Program)",
-      "period": "Sep 2015 \u2013 May 2019",
+      "period": "Sep 2015 – May 2019",
       "thesis": "Internet of Environmental Things: A Human-Centered Approach",
       "honors": "TIGP Full Fellowship, Best Presenter Award (ACM MobiSys 2018), Best Paper Award (IEEE TAAI 2018)"
     },
     {
       "degree": "M.Sc. in Communication Engineering (Merit)",
       "institution": "University of Manchester, United Kingdom",
-      "period": "Sep 2012 \u2013 Dec 2013"
+      "period": "Sep 2012 – Dec 2013"
     },
     {
       "degree": "B.Tech. in Electronics and Communication Engineering (Distinction)",
       "institution": "Punjab Technical University, India",
-      "period": "Aug 2008 \u2013 Jun 2012"
+      "period": "Aug 2008 – Jun 2012"
     }
   ],
   "awards": [
@@ -138,7 +139,7 @@
       "organization": "SNHCC Program, Academia Sinica"
     },
     {
-      "year": "2015 \u2013 2018",
+      "year": "2015 – 2018",
       "title": "TIGP Ph.D. Fellowship",
       "organization": "Academia Sinica, Taiwan"
     }
@@ -178,7 +179,7 @@
   "service": [
     {
       "category": "Editorial Boards",
-      "details": "SN Social Science (2022\u2013Present), Humanities and Social Sciences Communications (2023\u2013Present)"
+      "details": "SN Social Science (2022–Present), Humanities and Social Sciences Communications (2023–Present)"
     },
     {
       "category": "Technical Program Committees",

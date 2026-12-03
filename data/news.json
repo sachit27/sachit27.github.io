@@ -1,8 +1,18 @@
 [
   {
+    "date": "Nov 2026",
+    "badge": "Preprint",
+    "content": "<em>From Opinions to Commitments: Unstable Assignments and Silent Choices in AI-Mediated Proposals</em> posted on <strong>arXiv</strong> (2611.05135), with Javier Argota Sánchez-Vaquerizo, Arthur Capozzi and Dirk Helbing."
+  },
+  {
+    "date": "2026",
+    "badge": "Publication",
+    "content": "<em>Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis</em> accepted at the <strong>NeurIPS 2026 Workshop on Trustworthy AI for Good (AI4GOOD)</strong>. Try the <a href=\"./apps/provenance-lab/\">Provenance Lab demo</a>."
+  },
+  {
     "date": "2026",
     "badge": "Grant",
-    "content": "Awarded <strong>\u20ac227,000</strong> as Co-Principal Investigator by the <strong>Gerda Henkel Stiftung</strong> for the project <em>Contours of Future Democratic Society</em> (2026\u20132028)."
+    "content": "Awarded <strong>€227,000</strong> by the <strong>Gerda Henkel Stiftung</strong> as Principal Investigator, with Catarina Fontes (TUM), for <em>Democratic Algorithms for Cities: Whose Voice and Whose Power in AI-mediated Public Participation</em> (2026–2028), working with the cities of Munich and Zurich."
   },
   {
     "date": "2026",

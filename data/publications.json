@@ -1,5 +1,37 @@
 [
   {
+    "id": "mahajan2026tracing",
+    "title": "Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "NeurIPS 2026 Workshop on Trustworthy AI for Good (AI4GOOD)",
+    "year": 2026,
+    "selected": true,
+    "tags": [
+      "AI Auditing & Accountability",
+      "Participatory Governance"
+    ]
+  },
+  {
+    "id": "mahajan2026opinions",
+    "title": "From Opinions to Commitments: Unstable Assignments and Silent Choices in AI-Mediated Proposals",
+    "authors": [
+      "Sachit Mahajan",
+      "Javier Argota Sánchez-Vaquerizo",
+      "Arthur Capozzi",
+      "Dirk Helbing"
+    ],
+    "venue": "arXiv preprint arXiv:2611.05135",
+    "year": 2026,
+    "selected": true,
+    "tags": [
+      "AI Auditing & Accountability",
+      "Participatory Governance",
+      "Preprint"
+    ]
+  },
+  {
     "id": "mahajan2026provenance",
     "title": "Participatory provenance as representational auditing for AI-mediated public consultation",
     "authors": [
@@ -9,51 +41,26 @@
     "year": 2026,
     "selected": true,
     "tags": [
-      "AI for Environment",
-      "Value Sensitive Design (VSD)",
-      "Citizen Science",
-      "Environmental Monitoring",
+      "AI Auditing & Accountability",
+      "Participatory Governance",
       "Preprint"
     ]
   },
   {
-    "id": "hausladen2026beyond",
-    "title": "Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory Urban Planning",
+    "id": "dubey2026amuled",
+    "title": "AMULED: Addressing Moral Uncertainty using Large Language Models for Ethical Decision-Making (*Equal contribution)",
     "authors": [
-      "Carina I Hausladen",
-      "Javier Argota S\u00e1nchez-Vaquerizo",
-      "Michael Siebenmann",
-      "Arthur Capozzi",
-      "Sachit Mahajan",
-      "Dirk Helbing"
-    ],
-    "venue": "arXiv preprint arXiv:2604.16348",
-    "year": 2026,
-    "selected": true,
-    "tags": [
-      "AI for Environment",
-      "Citizen Science",
-      "Urban Resilience",
-      "Environmental Monitoring",
-      "Preprint"
-    ]
-  },
-  {
-    "title": "Not your mean green: beyond averages in mapping socio-spatial inequities in urban greenery for smart cities (*Equal contribution)",
-    "authors": [
-      "Jenny Martinez*",
-      "Javier Argota S\u00e1nchez-Vaquerizo",
+      "Rohit K. Dubey*",
+      "Damian Dailisan*",
       "Sachit Mahajan*"
     ],
-    "venue": "EPJ Data Science",
+    "venue": "Frontiers in Artificial Intelligence",
     "year": 2026,
+    "selected": false,
     "tags": [
-      "Urban Resilience",
-      "NBS",
-      "GIS"
-    ],
-    "id": "pub_0",
-    "selected": false
+      "AI Auditing & Accountability",
+      "Value-Sensitive Design"
+    ]
   },
   {
     "title": "Revisiting big data optimism: risks of data-driven black box algorithms for society",
@@ -64,11 +71,127 @@
     "venue": "Ethics and Information Technology",
     "year": 2026,
     "tags": [
-      "AI for Environment",
-      "VSD"
+      "AI Auditing & Accountability",
+      "Value-Sensitive Design"
     ],
     "id": "pub_1",
     "selected": false
+  },
+  {
+    "title": "Co-Designing AI Systems with Value-Sensitive Citizen Science",
+    "authors": [
+      "Sachit Mahajan",
+      "Dirk Helbing"
+    ],
+    "venue": "AI & Society",
+    "year": 2026,
+    "tags": [
+      "Value-Sensitive Design",
+      "Participatory Governance"
+    ],
+    "id": "pub_4",
+    "selected": true
+  },
+  {
+    "id": "mahajan2026imitating",
+    "title": "Who is imitating whom? Reframing bidirectional alignment as social learning and cultural transmission",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "CHI 2026 Workshop on Bidirectional Human-AI Alignment",
+    "year": 2026,
+    "selected": false,
+    "tags": [
+      "AI Auditing & Accountability",
+      "Value-Sensitive Design"
+    ]
+  },
+  {
+    "id": "hausladen2026beyond",
+    "title": "Beyond the Townhall: Spatial Anchoring and LLM Agents for Scalable Participatory Urban Planning",
+    "authors": [
+      "Carina I Hausladen",
+      "Javier Argota Sánchez-Vaquerizo",
+      "Michael Siebenmann",
+      "Arthur Capozzi",
+      "Sachit Mahajan",
+      "Dirk Helbing"
+    ],
+    "venue": "arXiv preprint arXiv:2604.16348",
+    "year": 2026,
+    "selected": true,
+    "tags": [
+      "Decision Support",
+      "Participatory Governance",
+      "Cities & Environment",
+      "Preprint"
+    ]
+  },
+  {
+    "title": "Not your mean green: beyond averages in mapping socio-spatial inequities in urban greenery for smart cities (*Equal contribution)",
+    "authors": [
+      "Jenny Martinez*",
+      "Javier Argota Sánchez-Vaquerizo",
+      "Sachit Mahajan*"
+    ],
+    "venue": "EPJ Data Science",
+    "year": 2026,
+    "tags": [
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "id": "pub_0",
+    "selected": false
+  },
+  {
+    "id": "mahajan2026densesensor",
+    "title": "Dense sensor networks for urban heat adaptation: resolving trajectories, spatial uncertainty and neighbourhood priorities",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "SSRN preprint (abstract 7376099)",
+    "year": 2026,
+    "tags": [
+      "Trustworthy Data",
+      "Decision Support",
+      "Cities & Environment",
+      "Preprint"
+    ],
+    "selected": false
+  },
+  {
+    "id": "mahajan2026routify",
+    "title": "Routify.ch: an open-source framework for pluralistic urban routing",
+    "authors": [
+      "Sachit Mahajan",
+      "Javier Argota Sánchez-Vaquerizo",
+      "Alexander Eggerth",
+      "C. Schweighofer",
+      "Dirk Helbing"
+    ],
+    "venue": "SSRN preprint",
+    "year": 2026,
+    "tags": [
+      "Decision Support",
+      "Participatory Governance",
+      "Cities & Environment",
+      "Preprint"
+    ],
+    "selected": false
+  },
+  {
+    "id": "mahajan2025moral",
+    "title": "Mapping Moral Reasoning in LLMs: A Multi-Dimensional Analysis of Safety Principle Conflicts",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+    "year": 2025,
+    "selected": true,
+    "tags": [
+      "AI Auditing & Accountability",
+      "Value-Sensitive Design"
+    ]
   },
   {
     "title": "Urban resilience through adaptive multifutures and nature-based solutions",
@@ -78,8 +201,8 @@
     "venue": "npj Urban Sustainability",
     "year": 2025,
     "tags": [
-      "Urban Resilience",
-      "NBS"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_2",
     "selected": true
@@ -93,25 +216,10 @@
     "venue": "npj Climate and Atmospheric Science",
     "year": 2025,
     "tags": [
-      "Environmental Monitoring",
-      "AI for Environment"
+      "Trustworthy Data",
+      "Cities & Environment"
     ],
     "id": "pub_3",
-    "selected": true
-  },
-  {
-    "title": "Co-Designing AI Systems with Value-Sensitive Citizen Science",
-    "authors": [
-      "Sachit Mahajan",
-      "Dirk Helbing"
-    ],
-    "venue": "AI & Society",
-    "year": 2025,
-    "tags": [
-      "AI for Environment",
-      "VSD"
-    ],
-    "id": "pub_4",
     "selected": true
   },
   {
@@ -122,7 +230,8 @@
     "venue": "Humanities and Social Sciences Communications",
     "year": 2025,
     "tags": [
-      "Citizens"
+      "Participatory Governance",
+      "Value-Sensitive Design"
     ],
     "id": "pub_5",
     "selected": false
@@ -137,7 +246,8 @@
     "venue": "Philosophical Transactions A",
     "year": 2024,
     "tags": [
-      "Citizens"
+      "Participatory Governance",
+      "Cities & Environment"
     ],
     "id": "pub_6",
     "selected": false
@@ -152,8 +262,9 @@
     "venue": "Sustainable Cities and Society",
     "year": 2024,
     "tags": [
-      "Environmental Monitoring",
-      "Citizens"
+      "Trustworthy Data",
+      "Participatory Governance",
+      "Cities & Environment"
     ],
     "id": "pub_7",
     "selected": false
@@ -162,13 +273,13 @@
     "title": "Global comparison of urban bike-sharing accessibility across 40 cities",
     "authors": [
       "Sachit Mahajan",
-      "Javier Argota S\u00e1nchez-Vaquerizo"
+      "Javier Argota Sánchez-Vaquerizo"
     ],
     "venue": "Scientific Reports",
     "year": 2024,
     "tags": [
-      "Urban Resilience",
-      "GIS"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_8",
     "selected": false
@@ -181,7 +292,8 @@
     "venue": "Philosophical Transactions of the Royal Society A",
     "year": 2024,
     "tags": [
-      "AI for Environment"
+      "Participatory Governance",
+      "Decision Support"
     ],
     "id": "pub_9",
     "selected": false
@@ -196,7 +308,8 @@
     "venue": "Ethics and Information Technology",
     "year": 2024,
     "tags": [
-      "AI for Environment"
+      "Value-Sensitive Design",
+      "AI Auditing & Accountability"
     ],
     "id": "pub_10",
     "selected": false
@@ -209,9 +322,8 @@
     "venue": "Ecological Indicators",
     "year": 2024,
     "tags": [
-      "Urban Resilience",
-      "NBS",
-      "GIS"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_11",
     "selected": true
@@ -228,8 +340,9 @@
     "venue": "Frontiers in Environmental Science",
     "year": 2024,
     "tags": [
-      "Environmental Monitoring",
-      "Citizens"
+      "Trustworthy Data",
+      "Participatory Governance",
+      "Cities & Environment"
     ],
     "id": "pub_12",
     "selected": false
@@ -237,7 +350,7 @@
   {
     "title": "A virtual reality experiment to study pedestrian perception of future street scenarios",
     "authors": [
-      "Javier Argota S\u00e1nchez-Vaquerizo",
+      "Javier Argota Sánchez-Vaquerizo",
       "Carina I. Hausladen",
       "Sachit Mahajan",
       "et al."
@@ -245,7 +358,8 @@
     "venue": "Scientific Reports",
     "year": 2024,
     "tags": [
-      "Urban Resilience"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_13",
     "selected": false
@@ -258,282 +372,25 @@
     "venue": "AI & Society",
     "year": 2024,
     "tags": [
-      "VSD"
+      "AI Auditing & Accountability",
+      "Value-Sensitive Design"
     ],
     "id": "pub_14",
-    "selected": false
-  },
-  {
-    "title": "Smart Cities and Access to Nature: A framework for evaluating green recreation space accessibility",
-    "authors": [
-      "Jenny Martinez",
-      "Sachit Mahajan"
-    ],
-    "venue": "IEEE Access",
-    "year": 2023,
-    "tags": [
-      "Urban Resilience",
-      "NBS"
-    ],
-    "id": "pub_15",
-    "selected": false
-  },
-  {
-    "title": "Democracy by Design: Perspectives for digitally assisted, participatory upgrades of society",
-    "authors": [
-      "Dirk Helbing",
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Journal of Computational Science",
-    "year": 2023,
-    "tags": [
-      "Citizens",
-      "VSD"
-    ],
-    "id": "pub_16",
-    "selected": false
-  },
-  {
-    "title": "Data Marketplaces: A Solution for Personal Data Control and Ownership?",
-    "authors": [
-      "Sachit Mahajan"
-    ],
-    "venue": "Sustainability",
-    "year": 2022,
-    "tags": [
-      "VSD"
-    ],
-    "id": "pub_17",
-    "selected": false
-  },
-  {
-    "title": "Design and development of an open-source framework for citizen-centric environmental monitoring and data analysis",
-    "authors": [
-      "Sachit Mahajan"
-    ],
-    "venue": "Scientific Reports",
-    "year": 2022,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_18",
-    "selected": false
-  },
-  {
-    "title": "Participatory resilience: Surviving, recovering and improving together",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Sustainable Cities and Society",
-    "year": 2022,
-    "tags": [
-      "Urban Resilience"
-    ],
-    "id": "pub_19",
-    "selected": false
-  },
-  {
-    "title": "Translating citizen-generated air quality data into evidence for shaping policy",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Humanities and Social Sciences Communications",
-    "year": 2022,
-    "tags": [
-      "Environmental Monitoring",
-      "Citizens"
-    ],
-    "id": "pub_20",
-    "selected": false
-  },
-  {
-    "title": "Vayu: An Open-Source Toolbox for Visualization and Analysis of Crowd-Sourced Sensor Data",
-    "authors": [
-      "Sachit Mahajan"
-    ],
-    "venue": "Sensors",
-    "year": 2021,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_21",
-    "selected": false
-  },
-  {
-    "title": "Ethics of smart cities: Towards value-sensitive design and co-evolving city life",
-    "authors": [
-      "Dirk Helbing",
-      "et al.",
-      "Sachit Mahajan"
-    ],
-    "venue": "Sustainability",
-    "year": 2021,
-    "tags": [
-      "VSD"
-    ],
-    "id": "pub_22",
-    "selected": false
-  },
-  {
-    "title": "Water, water, but not everywhere: analysis of shrinking water bodies using open access satellite data",
-    "authors": [
-      "Sachit Mahajan",
-      "Jenny Martinez"
-    ],
-    "venue": "International Journal of Sustainable Development & World Ecology",
-    "year": 2021,
-    "tags": [
-      "Environmental Monitoring",
-      "GIS"
-    ],
-    "id": "pub_23",
-    "selected": false
-  },
-  {
-    "title": "From Do-It-Yourself (DIY) to Do-It-Together (DIT): Reflections on designing a citizen-driven air quality monitoring framework in Taiwan",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Sustainable Cities and Society",
-    "year": 2021,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_24",
-    "selected": false
-  },
-  {
-    "title": "AirKit: A Citizen-Sensing Toolkit for Monitoring Air Quality",
-    "authors": [
-      "Sachit Mahajan",
-      "Jennifer Gabrys",
-      "Joanne Armitage"
-    ],
-    "venue": "Sensors",
-    "year": 2021,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_25",
-    "selected": false
-  },
-  {
-    "title": "Evaluation of low-cost sensors for quantitative personal exposure monitoring",
-    "authors": [
-      "Sachit Mahajan",
-      "Prashant Kumar"
-    ],
-    "venue": "Sustainable Cities and Society",
-    "year": 2020,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_26",
-    "selected": false
-  },
-  {
-    "title": "A citizen science approach for enhancing public understanding of air pollution",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Sustainable Cities and Society",
-    "year": 2020,
-    "tags": [
-      "Citizens"
-    ],
-    "id": "pub_27",
-    "selected": false
-  },
-  {
-    "title": "Why Is Short-Time PM2.5 Forecast Difficult? The Effects of Sudden Events",
-    "authors": [
-      "Nai-Cih Liou",
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "IEEE Access",
-    "year": 2019,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_28",
-    "selected": false
-  },
-  {
-    "title": "CAR: The clean air routing algorithm for path navigation with minimal PM2.5 exposure on the move",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "IEEE Access",
-    "year": 2019,
-    "tags": [
-      "Urban Resilience"
-    ],
-    "id": "pub_29",
-    "selected": false
-  },
-  {
-    "title": "Short-term PM2.5 forecasting using exponential smoothing method: A comparative analysis",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "Sensors",
-    "year": 2018,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_30",
-    "selected": false
-  },
-  {
-    "title": "Improving the accuracy and efficiency of PM2.5 forecast service using cluster-based hybrid neural network model",
-    "authors": [
-      "Sachit Mahajan",
-      "et al."
-    ],
-    "venue": "IEEE Access",
-    "year": 2018,
-    "tags": [
-      "AI for Environment",
-      "Environmental Monitoring"
-    ],
-    "id": "pub_31",
-    "selected": false
-  },
-  {
-    "title": "ADF: An anomaly detection framework for large-scale PM2.5 sensing systems",
-    "authors": [
-      "Ling-Jyh Chen",
-      "et al.",
-      "Sachit Mahajan"
-    ],
-    "venue": "IEEE Internet of Things Journal",
-    "year": 2017,
-    "tags": [
-      "Environmental Monitoring"
-    ],
-    "id": "pub_32",
     "selected": false
   },
   {
     "title": "Democratizing Urban Mobility Through an Open-Source, Multi-Criteria Route Recommendation System",
     "authors": [
       "Alexander Eggerth",
-      "Javier Argota S\u00e1nchez-Vaquerizo",
+      "Javier Argota Sánchez-Vaquerizo",
       "Dirk Helbing",
       "Sachit Mahajan"
     ],
     "venue": "ACM RecSys",
     "year": 2024,
     "tags": [
-      "Urban Resilience"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_33",
     "selected": false
@@ -548,9 +405,240 @@
     "venue": "CfC St. Moritz Academic Research Track",
     "year": 2024,
     "tags": [
-      "Environmental Monitoring"
+      "Trustworthy Data",
+      "Participatory Governance"
     ],
     "id": "pub_34",
+    "selected": false
+  },
+  {
+    "title": "Smart Cities and Access to Nature: A framework for evaluating green recreation space accessibility",
+    "authors": [
+      "Jenny Martinez",
+      "Sachit Mahajan"
+    ],
+    "venue": "IEEE Access",
+    "year": 2023,
+    "tags": [
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "id": "pub_15",
+    "selected": false
+  },
+  {
+    "title": "Democracy by Design: Perspectives for digitally assisted, participatory upgrades of society",
+    "authors": [
+      "Dirk Helbing",
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Journal of Computational Science",
+    "year": 2023,
+    "tags": [
+      "Participatory Governance",
+      "Value-Sensitive Design"
+    ],
+    "id": "pub_16",
+    "selected": false
+  },
+  {
+    "title": "Data Marketplaces: A Solution for Personal Data Control and Ownership?",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "Sustainability",
+    "year": 2022,
+    "tags": [
+      "Value-Sensitive Design",
+      "Trustworthy Data"
+    ],
+    "id": "pub_17",
+    "selected": false
+  },
+  {
+    "title": "Design and development of an open-source framework for citizen-centric environmental monitoring and data analysis",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "Scientific Reports",
+    "year": 2022,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_18",
+    "selected": false
+  },
+  {
+    "title": "Participatory resilience: Surviving, recovering and improving together",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Sustainable Cities and Society",
+    "year": 2022,
+    "tags": [
+      "Participatory Governance",
+      "Cities & Environment"
+    ],
+    "id": "pub_19",
+    "selected": false
+  },
+  {
+    "title": "Translating citizen-generated air quality data into evidence for shaping policy",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Humanities and Social Sciences Communications",
+    "year": 2022,
+    "tags": [
+      "Trustworthy Data",
+      "Decision Support",
+      "Participatory Governance",
+      "Cities & Environment"
+    ],
+    "id": "pub_20",
+    "selected": false
+  },
+  {
+    "title": "Vayu: An Open-Source Toolbox for Visualization and Analysis of Crowd-Sourced Sensor Data",
+    "authors": [
+      "Sachit Mahajan"
+    ],
+    "venue": "Sensors",
+    "year": 2021,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_21",
+    "selected": false
+  },
+  {
+    "title": "Ethics of smart cities: Towards value-sensitive design and co-evolving city life",
+    "authors": [
+      "Dirk Helbing",
+      "et al.",
+      "Sachit Mahajan"
+    ],
+    "venue": "Sustainability",
+    "year": 2021,
+    "tags": [
+      "Value-Sensitive Design",
+      "Cities & Environment"
+    ],
+    "id": "pub_22",
+    "selected": false
+  },
+  {
+    "title": "Water, water, but not everywhere: analysis of shrinking water bodies using open access satellite data",
+    "authors": [
+      "Sachit Mahajan",
+      "Jenny Martinez"
+    ],
+    "venue": "International Journal of Sustainable Development & World Ecology",
+    "year": 2021,
+    "tags": [
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "id": "pub_23",
+    "selected": false
+  },
+  {
+    "title": "From Do-It-Yourself (DIY) to Do-It-Together (DIT): Reflections on designing a citizen-driven air quality monitoring framework in Taiwan",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Sustainable Cities and Society",
+    "year": 2021,
+    "tags": [
+      "Trustworthy Data",
+      "Participatory Governance",
+      "Value-Sensitive Design",
+      "Cities & Environment"
+    ],
+    "id": "pub_24",
+    "selected": false
+  },
+  {
+    "title": "AirKit: A Citizen-Sensing Toolkit for Monitoring Air Quality",
+    "authors": [
+      "Sachit Mahajan",
+      "Jennifer Gabrys",
+      "Joanne Armitage"
+    ],
+    "venue": "Sensors",
+    "year": 2021,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_25",
+    "selected": false
+  },
+  {
+    "title": "Evaluation of low-cost sensors for quantitative personal exposure monitoring",
+    "authors": [
+      "Sachit Mahajan",
+      "Prashant Kumar"
+    ],
+    "venue": "Sustainable Cities and Society",
+    "year": 2020,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_26",
+    "selected": false
+  },
+  {
+    "title": "A citizen science approach for enhancing public understanding of air pollution",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Sustainable Cities and Society",
+    "year": 2020,
+    "tags": [
+      "Participatory Governance",
+      "Cities & Environment"
+    ],
+    "id": "pub_27",
+    "selected": false
+  },
+  {
+    "title": "Why Is Short-Time PM2.5 Forecast Difficult? The Effects of Sudden Events",
+    "authors": [
+      "Nai-Cih Liou",
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "IEEE Access",
+    "year": 2019,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_28",
+    "selected": false
+  },
+  {
+    "title": "CAR: The clean air routing algorithm for path navigation with minimal PM2.5 exposure on the move",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "IEEE Access",
+    "year": 2019,
+    "tags": [
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "id": "pub_29",
     "selected": false
   },
   {
@@ -563,10 +651,40 @@
     "venue": "iSCAPE Project Final Event",
     "year": 2019,
     "tags": [
-      "NBS",
-      "Urban Resilience"
+      "Decision Support",
+      "Cities & Environment"
     ],
     "id": "pub_35",
+    "selected": false
+  },
+  {
+    "title": "Short-term PM2.5 forecasting using exponential smoothing method: A comparative analysis",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "Sensors",
+    "year": 2018,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_30",
+    "selected": false
+  },
+  {
+    "title": "Improving the accuracy and efficiency of PM2.5 forecast service using cluster-based hybrid neural network model",
+    "authors": [
+      "Sachit Mahajan",
+      "et al."
+    ],
+    "venue": "IEEE Access",
+    "year": 2018,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_31",
     "selected": false
   },
   {
@@ -577,9 +695,98 @@
     "venue": "MobiSys '18 Ph.D. Forum",
     "year": 2018,
     "tags": [
-      "Environmental Monitoring"
+      "Trustworthy Data",
+      "Cities & Environment"
     ],
     "id": "pub_36",
+    "selected": false
+  },
+  {
+    "id": "luo2018fast",
+    "title": "A fast PM2.5 forecast approach based on time-series data analysis, regression and regularization",
+    "authors": [
+      "Cyuan-Heng Luo",
+      "H. Yang",
+      "L.-P. Huang",
+      "Sachit Mahajan",
+      "Ling-Jyh Chen"
+    ],
+    "venue": "IEEE Conference on Technologies and Applications of Artificial Intelligence (TAAI)",
+    "year": 2018,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "selected": false
+  },
+  {
+    "id": "huang2018mosquito",
+    "title": "A vector mosquitoes classification system based on edge computing and deep learning (Best Paper Award)",
+    "authors": [
+      "L.-P. Huang",
+      "M.-H. Hong",
+      "Cyuan-Heng Luo",
+      "Sachit Mahajan",
+      "Ling-Jyh Chen"
+    ],
+    "venue": "IEEE Conference on Technologies and Applications of Artificial Intelligence (TAAI)",
+    "year": 2018,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "selected": false
+  },
+  {
+    "id": "mahajan2018assistant",
+    "title": "Design and implementation of IoT-enabled personal air quality assistant on instant messenger",
+    "authors": [
+      "Sachit Mahajan",
+      "W.-L. Wu",
+      "Tzu-Chieh Tsai",
+      "Ling-Jyh Chen"
+    ],
+    "venue": "10th International Conference on Management of Digital EcoSystems (MEDES)",
+    "year": 2018,
+    "tags": [
+      "Trustworthy Data",
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "selected": false
+  },
+  {
+    "id": "mahajan2018carmobisys",
+    "title": "CAR: the cleanest air routing algorithm for path navigation with minimal PM2.5 exposure on the move",
+    "authors": [
+      "Sachit Mahajan",
+      "Yu-Siou Tang",
+      "Dong-Yi Wu",
+      "Tzu-Chieh Tsai",
+      "Ling-Jyh Chen"
+    ],
+    "venue": "ACM MobiSys",
+    "year": 2018,
+    "tags": [
+      "Decision Support",
+      "Cities & Environment"
+    ],
+    "selected": false
+  },
+  {
+    "title": "ADF: An anomaly detection framework for large-scale PM2.5 sensing systems",
+    "authors": [
+      "Ling-Jyh Chen",
+      "et al.",
+      "Sachit Mahajan"
+    ],
+    "venue": "IEEE Internet of Things Journal",
+    "year": 2017,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
+    "id": "pub_32",
     "selected": false
   },
   {
@@ -591,7 +798,8 @@
     "venue": "Int. Conf. on IoT as a Service, Springer",
     "year": 2017,
     "tags": [
-      "AI for Environment"
+      "Trustworthy Data",
+      "Cities & Environment"
     ],
     "id": "pub_37",
     "selected": false
@@ -605,9 +813,26 @@
     "venue": "IEEE GLOBECOM",
     "year": 2017,
     "tags": [
-      "Environmental Monitoring"
+      "Trustworthy Data",
+      "Cities & Environment"
     ],
     "id": "pub_38",
+    "selected": false
+  },
+  {
+    "id": "mahajan2017nn",
+    "title": "An empirical study of PM2.5 forecasting using neural network",
+    "authors": [
+      "Sachit Mahajan",
+      "Ling-Jyh Chen",
+      "Tzu-Chieh Tsai"
+    ],
+    "venue": "IEEE Smart World Congress",
+    "year": 2017,
+    "tags": [
+      "Trustworthy Data",
+      "Cities & Environment"
+    ],
     "selected": false
   }
 ]
